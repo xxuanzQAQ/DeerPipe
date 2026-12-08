@@ -1,0 +1,27 @@
+{
+  "签到相关": {
+    "desc": "每日打卡、补签、戒除与面板",
+    "data": [
+      {"name": "鹿", "eg": "鹿", "highlight": 0},
+      {"name": "看鹿", "eg": "看鹿 或 @某人 看鹿", "highlight": 3},
+      {"name": "补鹿", "eg": "补鹿 3", "highlight": 2},
+      {"name": "戒鹿", "eg": "戒鹿 或 戒鹿 3", "highlight": 5}
+    ]
+  },
+  "排行榜": {
+    "desc": "本群本月次数排行",
+    "data": [
+      {"name": "鹿榜", "eg": "鹿榜", "highlight": 1},
+      {"name": "戒鹿榜", "eg": "戒鹿榜", "highlight": 4}
+    ]
+  },
+  "鹿友": {
+    "desc": "互帮互助，让朋友帮你签到",
+    "data": [
+      {"name": "添加鹿友", "eg": "添加鹿友 @某人", "highlight": 2},
+      {"name": "绝交鹿友", "eg": "绝交鹿友 @某人", "highlight": 5},
+      {"name": "我的鹿友", "eg": "我的鹿友", "highlight": 3},
+      {"name": "帮鹿", "eg": "帮鹿 @某人", "highlight": 0}
+    ]
+  }
+}

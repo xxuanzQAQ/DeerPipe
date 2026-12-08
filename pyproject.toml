@@ -1,0 +1,25 @@
+[project]
+name = "DeerPipe"
+version = "1.2.8"
+description = "🦌管签到 · GsCore 移植版：月历面板、补签、戒除、群榜单与🦌友互帮"
+authors = [
+    { name = "GsCore Plugin" },
+]
+dependencies = []
+requires-python = ">=3.11"
+readme = "README.md"
+license = { text = "MIT" }
+
+[tool.pdm]
+distribution = false
+
+[tool.pyright]
+include = ["DeerPipe"]
+exclude = ["**/__pycache__", "DeerPipe/texture2d"]
+extraPaths = [
+    "../../../",
+    "../../../gsuid_core",
+]
+pythonVersion = "3.11"
+typeCheckingMode = "basic"
+reportMissingTypeStubs = false
